@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# gstack build artifacts
+.claude/skills/gstack/browse/dist/
+.claude/skills/gstack/design/dist/
+.claude/skills/gstack/bin/gstack-global-discover
+.claude/skills/gstack/bun.lock
+
+# OS files
+.DS_Store
